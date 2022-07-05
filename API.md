@@ -10,6 +10,14 @@ To authenticate your API requests, you need to set `X-API-KEY` HTTP header to yo
 
 # Endpoints
 ## `/roles`
+Endpoint: `https://backend.jobprotocol.xyz/roles`. Method: `GET`. Parameters: none.
+
+Example result:
+```
+
+```
+
+
 
 # Todo
 - Explain the goal of the API
