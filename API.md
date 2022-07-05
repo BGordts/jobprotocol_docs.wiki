@@ -8,5 +8,8 @@ To get access to the Job Protocol API, please follow these steps:
 # Authentication
 To authenticate your API requests, you need to set `X-API-KEY` HTTP header to your API key (see setup above).
 
+# Endpoints
+## `/roles`
+
 # Todo
 - Explain the goal of the API
