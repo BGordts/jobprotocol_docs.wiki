@@ -1,3 +1,5 @@
+:warning: It's early days for our API, so things might change quickly. Suggestions and feedback always welcome at team <at> jobprotocol.xyz!
+
 # Set up
 To get access to the Job Protocol API, please follow these steps:
 1. Create an account on `https://app.jobprotocol.xyz/` by clicking `Become a Referrer`.
