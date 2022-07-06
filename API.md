@@ -17,10 +17,13 @@ Fetch all live roles. Includes personal referral link per role.
 Endpoint: `https://backend.jobprotocol.xyz/roles`. Method: `GET`. Parameters: none.
 
 Result object
-- `success` - `true` | `false` - did the request complete successfully?
-- `message` - `string` - (only when `success == false`) error message detailing the error that occured.
-- `roles` - `array<object>` - (only when `success == true`) list of live roles
-
+- `success` - `true` | `false` - Did the request complete successfully?
+- `message` - `string` - (Only when `success == false`) error message detailing the error that occured.
+- `roles` - `array<object>` - (Only when `success == true`) list of live roles
+    - `role` - `object` - Role information
+        
+    - `referral_link` - `string` - Personal referral link. Every candidate that applies to the role through this link will be attributed to you.
+    - `referral_id` - `string` - Referral id.
 
 
 Example result:
