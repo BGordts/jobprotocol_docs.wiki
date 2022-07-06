@@ -10,9 +10,18 @@ To authenticate your API requests, you need to set `X-API-KEY` HTTP header to yo
 
 # Endpoints
 ## `/roles`
-Fetch all live roles. Includes personal referral link.
+Fetch all live roles. Includes personal referral link per role.
+
+:warning: Can take a while to load, especially on your first call, as personal referral links are created for each role. Should go faster from there.
 
 Endpoint: `https://backend.jobprotocol.xyz/roles`. Method: `GET`. Parameters: none.
+
+Result object
+- `success` - `true` | `false` - did the request complete successfully?
+- `message` - `string` - (only when `success == false`) error message detailing the error that occured.
+- `roles` - `array<object>` - (only when `success == true`) list of live roles
+
+
 
 Example result:
 ```
