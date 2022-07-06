@@ -31,6 +31,9 @@ Result object
         - `equity_pct_max` - `number`  If == 0: no equity grant information is provided. If != 0: the high end of the equity grant range (part of compensation).
         - `role_id` - `string` - The ID of the role.
         - `state` - `string` - Currently, always `Live`, meaning that the role is open and accepting new candidates. Hidden / closed roles are currently not returned.
+        - `company` - `object` - Information of the company listing this role
+            - `name` - `string` - Name of the company
+            - `logo` - `string` - URL hosting the logo of the company
     - `referral_link` - `string` - Personal referral link. Every candidate that applies to the role through this link will be attributed to you.
     - `referral_id` - `string` - Referral id.
 
