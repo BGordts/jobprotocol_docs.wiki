@@ -21,7 +21,16 @@ Result object
 - `message` - `string` - (Only when `success == false`) error message detailing the error that occured.
 - `roles` - `array<object>` - (Only when `success == true`) list of live roles
     - `role` - `object` - Role information
-        
+        - `title` - `string` - Title of the role
+        - `job_description` - `string` - The job description in rich text formatted with BBCode (https://en.wikipedia.org/wiki/BBCode)
+        - `location` - `string` - The location(s) where the company is hiring. Can be timezones.
+        - `bounty` - `number` - The Bounty for this role. This is how much the referrer of the candidate that ends up being hired earns.
+        - `salary_min` - `number` - If == 0: no salary information is provided. If != 0: the low end of the salary range.
+        - `salary_max` - `number`  If == 0: no salary information is provided. If != 0: the high end of the salary range.
+        - `equity_pct_min` - `number`  If == 0: no equity grant information is provided. If != 0: the low end of the equity grant range (part of compensation).
+        - `equity_pct_max` - `number`  If == 0: no equity grant information is provided. If != 0: the high end of the equity grant range (part of compensation).
+        - `role_id` - `string` - The ID of the role.
+        - `state` - `string` - Currently, always `Live`, meaning that the role is open and accepting new candidates. Hidden / closed roles are currently not returned.
     - `referral_link` - `string` - Personal referral link. Every candidate that applies to the role through this link will be attributed to you.
     - `referral_id` - `string` - Referral id.
 
