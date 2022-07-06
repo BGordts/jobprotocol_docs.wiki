@@ -108,9 +108,3 @@ Example result:
     ]
 }
 ```
-
-
-
-# Todo
-- Explain the goal of the API
-- Explain how Job Protocol works, and what the personal referral link is.
