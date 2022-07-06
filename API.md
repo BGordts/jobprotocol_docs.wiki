@@ -1,5 +1,17 @@
 :warning: It's early days for our API, so things might change quickly. Suggestions and feedback always welcome at team at jobprotocol.xyz!
 
+# Basics
+Job Protocol is an open recruitment marketplace. Companies can list open roles and attach a bounty or placement fee. Anyone can refer candidates for these open roles, and if the company ends up hiring a candidate, the referrer earns the bounty.
+
+We use the following terminology in our documentation:
+- **Company**: The entity posting roles. Currently, we only accept Web3 projects / companies / DAOs...
+- **Role**: A full time open position at a Company.
+- **Bounty**: The placement fee or reward attached to a Role given to the Referrer that refers the Candidate that ends up being hired by the Company for the Role.
+- **Candidate**: A candidate to fill an open Role.
+- **Referrer**: Someone referring a Candidate to an open Role.
+
+You can find an overview of all open roles on our website: https://app.jobprotocol.xyz/.
+
 # Set up
 To get access to the Job Protocol API, please follow these steps:
 1. Create an account on `https://app.jobprotocol.xyz/` by clicking `Become a Referrer`.
