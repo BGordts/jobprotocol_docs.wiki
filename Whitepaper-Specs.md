@@ -1,0 +1,10 @@
+Role
+- client_id: id
+- title: string
+- job description: string
+- status: <live | hidden | closed>
+
+Candidate
+- first_name
+- last_name
+- contact_information
