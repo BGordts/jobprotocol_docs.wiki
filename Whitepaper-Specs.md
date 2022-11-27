@@ -1,6 +1,8 @@
 Client
 - client_id
 - name
+- website
+- social_profiles[]
 
 Role
 - client_id: id
