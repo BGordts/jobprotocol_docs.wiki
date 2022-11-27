@@ -1,3 +1,7 @@
+Client
+- client_id
+- name
+
 Role
 - client_id: id
 - title: string
