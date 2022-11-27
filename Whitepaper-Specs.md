@@ -9,6 +9,9 @@ Role
 - title: string
 - job description: string
 - status: <live | hidden | closed>
+- requirements[]
+- bounty
+- 
 
 Candidate
 - first_name
