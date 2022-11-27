@@ -3,6 +3,7 @@ Client
 - name
 - website
 - social_profiles[]
+- referred_by
 
 Role
 - client_id: id
